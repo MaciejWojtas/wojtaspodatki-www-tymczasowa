@@ -6,7 +6,7 @@
     <atom:link href="https://www.wojtaspodatki.pl/blog/rss.xml" rel="self" type="application/rss+xml" />
     <description>Praktyczne artykuły o księgowości, podatkach i KSeF. Biuro rachunkowe Oświęcim.</description>
     <language>pl-PL</language>
-    <lastBuildDate>Mon, 07 Dec 2026 17:54:25 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 17:57:01 GMT</lastBuildDate>
     <item>
       <title>Co można wrzucić w koszty w JDG (2026) — zasady, samochód, laptop, praca z domu</title>
       <link>https://www.wojtaspodatki.pl/blog/koszty-uzyskania-przychodu-jdg-co-wrzucic-w-koszty-2026/</link>
@@ -21,6 +21,15 @@
       <link>https://www.wojtaspodatki.pl/blog/najem-prywatny-a-vat-i-ryczalt-2026/</link>
       <guid isPermaLink="true">https://www.wojtaspodatki.pl/blog/najem-prywatny-a-vat-i-ryczalt-2026/</guid>
       <description>Najem prywatny a VAT: ryczałt 8,5% i 12,5% w 2026 r., zmiana od 2027 r. dla przychodów od podmiotów powiązanych, limit 240 000 zł przy JDG, terminy, PIT-28.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <author>biuro@wojtaspodatki.pl (Magdalena Wojtas)</author>
+      <category>Poradnik</category>
+    </item>
+    <item>
+      <title>VAT-R krok po kroku — rejestracja do VAT nowej JDG</title>
+      <link>https://www.wojtaspodatki.pl/blog/vat-r-rejestracja-do-vat-nowa-jdg/</link>
+      <guid isPermaLink="true">https://www.wojtaspodatki.pl/blog/vat-r-rejestracja-do-vat-nowa-jdg/</guid>
+      <description>VAT-R: kto musi, a kto może złożyć zgłoszenie rejestracyjne do VAT, w jakim terminie, jak je wysłać online i co zawiera formularz VAT-R(18). Rejestracja 0 zł.</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <author>biuro@wojtaspodatki.pl (Magdalena Wojtas)</author>
       <category>Poradnik</category>
