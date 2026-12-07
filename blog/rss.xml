@@ -6,7 +6,7 @@
     <atom:link href="https://www.wojtaspodatki.pl/blog/rss.xml" rel="self" type="application/rss+xml" />
     <description>Praktyczne artykuły o księgowości, podatkach i KSeF. Biuro rachunkowe Oświęcim.</description>
     <language>pl-PL</language>
-    <lastBuildDate>Mon, 07 Dec 2026 14:45:27 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:30:26 GMT</lastBuildDate>
     <item>
       <title>Co można wrzucić w koszty w JDG (2026) — zasady, samochód, laptop, praca z domu</title>
       <link>https://www.wojtaspodatki.pl/blog/koszty-uzyskania-przychodu-jdg-co-wrzucic-w-koszty-2026/</link>
@@ -15,6 +15,15 @@
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <author>biuro@wojtaspodatki.pl (Magdalena Wojtas)</author>
       <category>JDG</category>
+    </item>
+    <item>
+      <title>Najem prywatny a VAT i ryczałt w 2026 r. — mieszkanie, garaż, limit 240 000 zł</title>
+      <link>https://www.wojtaspodatki.pl/blog/najem-prywatny-a-vat-i-ryczalt-2026/</link>
+      <guid isPermaLink="true">https://www.wojtaspodatki.pl/blog/najem-prywatny-a-vat-i-ryczalt-2026/</guid>
+      <description>Najem prywatny a VAT: ryczałt 8,5% i 12,5% w 2026 r., zmiana od 2027 r. dla przychodów od podmiotów powiązanych, limit 240 000 zł przy JDG, terminy, PIT-28.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <author>biuro@wojtaspodatki.pl (Magdalena Wojtas)</author>
+      <category>Poradnik</category>
     </item>
     <item>
       <title>ZUS dla nowej firmy 2026 — ulga na start, preferencyjny ZUS i Mały ZUS Plus krok po kroku</title>
