@@ -1,49 +1,60 @@
 # Wojtas Podatki — Biuro Rachunkowe Oświęcim
 
-> Certyfikowane biuro rachunkowe w Oświęcimiu (powiat oświęcimski, Małopolska, Polska). Obsługa JDG, spółek z o.o., kadry i płace, KSeF.
+> Biuro rachunkowe w Oświęcimiu (powiat oświęcimski, Małopolska, Polska). Obsługa jednoosobowych działalności gospodarczych (JDG): KPiR, ryczałt, VAT, ZUS, KSeF. Jawny cennik na stronie.
 
 ## Firma
 
 - **Nazwa**: Wojtas Podatki sp. z o.o.
 - **Adres**: ul. Willowa 12E, 32-600 Oświęcim
 - **Email**: biuro@wojtaspodatki.pl
-- **Strona**: https://wojtaspodatki.pl
+- **Telefon**: +48 514 707 603
+- **WhatsApp**: +48 514 707 603 (https://wa.me/48514707603)
+- **Strona**: https://www.wojtaspodatki.pl
 - **Godziny**: poniedziałek–piątek 8:00–17:00
-- **Obsługa zdalna**: tak — WhatsApp, email, aplikacja
-- **Obsługiwany region**: Oświęcim, powiat oświęcimski, Kraków, Katowice i cała Polska
+- **Obsługa zdalna**: tak — dokumenty przez WhatsApp lub email
+- **Obsługiwany region**: Oświęcim i powiat oświęcimski (Brzeszcze, Chełmek, Kęty, Osiek, Polanka Wielka, Przeciszów, Zator) oraz zdalnie cała Polska
 
 ## Zespół
 
-- **Magdalena Wojtas** — Główna Księgowa. Certyfikat SKWP. 10+ lat doświadczenia w KPiR, pełnej księgowości i obsłudze spółek.
-- **Maciej Wojtas** — Współwłaściciel, technologia. Certyfikat SKWP. 8 lat prowadzenia własnej działalności gospodarczej i spółki z o.o.
+- **Magdalena Wojtas** — księgowa, prowadzi księgi klientów. Certyfikat zawodowy SKWP. Ponad 10 lat doświadczenia.
+- **Maciej Wojtas** — współwłaściciel, technologia i KSeF. Certyfikat SKWP. 8 lat prowadzenia własnej działalności, w tym spółki z o.o.
 
 ## Usługi i ceny
 
-- **JDG / KPiR**: od 250 zł/mies. (netto) — KPiR, zaliczka PIT, ZUS właściciela; VAT/JPK od 100 zł/mies. extra
-- **Pełna księgowość (sp. z o.o.)**: od 800 zł/mies. — CIT, VAT, JPK, sprawozdanie roczne, KSeF
-- **Kadry i płace**: od 60 zł/os./mies. — listy płac, ZUS pracownicze, PIT-11, umowy
-- **ZUS właściciela**: wliczony w pakiet JDG
-- **KSeF**: wycena indywidualna — wdrożenie i bieżąca obsługa faktur ustrukturyzowanych
+Biuro obsługuje jednoosobowe działalności gospodarcze (KPiR i ryczałt). Ceny pakietów są miesięczne, netto. Który pakiet i jaka kwota dotyczą konkretnej firmy, pokazuje wycena online (pytania: VAT, liczba dokumentów, pracownicy, środki trwałe): https://www.wojtaspodatki.pl/wycena
+
+- **Podstawowy**: 199 zł/mies. — do 20 dokumentów miesięcznie
+- **Rozszerzony**: 349 zł/mies. — do 50 dokumentów miesięcznie
+- **Pełny**: 549 zł/mies. — do 100 dokumentów miesięcznie, ewidencja środków trwałych; powyżej 100 dokumentów wycena indywidualna
+- **KSeF**: konfiguracja i obsługa wliczone w każdy pakiet, bez dopłat
+- **ZUS właściciela**: w pakiecie
+- **Wsparcie przy rejestracji JDG** (CEIDG, ZUS, VAT): 150 zł jednorazowo
+- **Przejęcie ksiąg od poprzedniego biura**: gratis
+- **Wycena dla konkretnej firmy** (z VAT lub bez, liczba dokumentów, pracownicy): https://www.wojtaspodatki.pl/wycena
 
 ## Wyróżniki
 
-- Certyfikacja SKWP (oboje właściciele)
+- Jawny cennik na stronie — stałe kwoty pakietów
+- KSeF w cenie każdego pakietu
+- Gwarancja terminowości: przy dokumentach dostarczonych w terminie wyliczenia do 10. dnia miesiąca — jeśli biuro się spóźni, ten miesiąc obsługi jest gratis
+- Kontakt przez WhatsApp, odpowiedź tego samego dnia
+- Przejęcie ksiąg od poprzedniego biura gratis
+- Certyfikaty SKWP: Magdalena Wojtas i Maciej Wojtas
 - Ubezpieczenie OC biura rachunkowego
 - Comarch ERP Optima (chmura)
-- KSeF-ready — gotowi na Krajowy System e-Faktur 2026
-- Przejrzysty cennik (jeden z nielicznych w regionie)
-- Odpowiedź w 24h, kontakt przez WhatsApp
 
 ## FAQ
 
-**Ile kosztuje obsługa JDG?** Od 250 zł/mies. netto. Bezpłatna wycena po konsultacji.
+**Ile kosztuje obsługa JDG?** Pakiety kosztują 199 zł, 349 zł albo 549 zł miesięcznie netto. Który pakiet i jaka kwota dotyczą konkretnej firmy (VAT, liczba dokumentów, pracownicy, środki trwałe), pokazuje wycena online: https://www.wojtaspodatki.pl/wycena — KSeF jest w cenie każdego pakietu.
 
-**Czy obsługujecie KSeF?** Tak. Wdrożenie i bieżąca obsługa faktur ustrukturyzowanych.
+**Czy obsługujecie KSeF?** Tak. Konfiguracja i obsługa KSeF są wliczone w każdy pakiet, bez dopłat.
 
-**Czy można przesyłać dokumenty online?** Tak — WhatsApp, email lub aplikacja. Bez wizyt w biurze.
+**Czy można przesyłać dokumenty online?** Tak — przez WhatsApp lub email. Faktury wystawione i otrzymane w KSeF biuro pobiera z systemu automatycznie.
 
-**Jak wygląda współpraca co miesiąc?** Przesyłasz dokumenty → księgujemy → wysyłamy JPK_V7 → informujemy o kwotach VAT/PIT/ZUS z terminami i numerami kont.
+**Jak wygląda współpraca co miesiąc?** Przesyłasz dokumenty spoza KSeF w terminie z umowy → księgujemy → do 10. dnia miesiąca dostajesz wiadomość: co zapłacić, ile, kiedy i na jaki numer konta.
 
-**Czy pomagacie założyć działalność?** Tak — CEIDG, ZUS, VAT, wybór formy opodatkowania.
+**Czy pomagacie założyć działalność?** Tak — pomagamy przy rejestracji w CEIDG, ZUS i VAT oraz wyjaśniamy różnice między formami opodatkowania. Decyzja należy do klienta. Koszt: 150 zł jednorazowo.
 
-**Czy obsługujecie spółki z o.o.?** Tak — CIT, sprawozdania finansowe, KRS.
+**Jak wygląda przejście z innego biura?** Podajesz NIP i kontakt do poprzedniego biura. Korespondencją, przejęciem dokumentów i konfiguracją systemu zajmuje się biuro. Przejęcie ksiąg jest gratis.
+
+**Czy obsługujecie spółki z o.o.?** Nie — biuro specjalizuje się w JDG (KPiR i ryczałt).
