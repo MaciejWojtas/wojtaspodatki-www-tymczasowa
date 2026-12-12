@@ -4,4 +4,4 @@
 :HL["/images/magdalena-profile.jpg","image"]
 :HL["/images/maciej-profile.jpg","image"]
 :HL["/logo.svg","image"]
-0:{"buildId":"pLscvhggQmiNgFlMJoaBS","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"biuro-rachunkowe-zator","paramType":null,"paramKey":"biuro-rachunkowe-zator","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+0:{"buildId":"OWI0aHKp5fJByIptKqGFg","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"biuro-rachunkowe-zator","paramType":null,"paramKey":"biuro-rachunkowe-zator","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
