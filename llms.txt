@@ -21,23 +21,23 @@
 
 ## Usługi i ceny
 
-Biuro obsługuje jednoosobowe działalności gospodarcze (KPiR i ryczałt). Ceny pakietów są miesięczne, netto. Który pakiet i jaka kwota dotyczą konkretnej firmy, pokazuje wycena online (pytania: VAT, liczba dokumentów, pracownicy, środki trwałe): https://www.wojtaspodatki.pl/wycena
+Biuro obsługuje jednoosobowe działalności gospodarcze (KPiR i ryczałt). Ceny pakietów są miesięczne, netto. VAT + JPK_V7 są w każdym pakiecie — o pakiecie decyduje liczba dokumentów i środki trwałe, nie VAT. Pakiet i kwotę dla konkretnej firmy (liczba dokumentów, środki trwałe, pracownicy) pokazuje wycena online: https://www.wojtaspodatki.pl/wycena
 
-- **Podstawowy**: 199 zł/mies. — do 20 dokumentów miesięcznie
+- **Podstawowy**: 199 zł/mies. — KPiR lub ryczałt, VAT + JPK_V7, ZUS właściciela, do 20 dokumentów miesięcznie
 - **Rozszerzony**: 349 zł/mies. — do 50 dokumentów miesięcznie
 - **Pełny**: 549 zł/mies. — do 100 dokumentów miesięcznie, ewidencja środków trwałych; powyżej 100 dokumentów wycena indywidualna
 - **KSeF**: konfiguracja i obsługa wliczone w każdy pakiet, bez dopłat
 - **ZUS właściciela**: w pakiecie
 - **Wsparcie przy rejestracji JDG** (CEIDG, ZUS, VAT): 150 zł jednorazowo
 - **Przejęcie ksiąg od poprzedniego biura**: gratis
-- **Wycena dla konkretnej firmy** (z VAT lub bez, liczba dokumentów, pracownicy): https://www.wojtaspodatki.pl/wycena
+- **Wycena dla konkretnej firmy** (liczba dokumentów, środki trwałe, pracownicy): https://www.wojtaspodatki.pl/wycena
 
 ## Wyróżniki
 
 - Jawny cennik na stronie — stałe kwoty pakietów
 - KSeF w cenie każdego pakietu
 - Gwarancja terminowości: przy dokumentach dostarczonych w terminie wyliczenia do 10. dnia miesiąca — jeśli biuro się spóźni, ten miesiąc obsługi jest gratis
-- Kontakt przez WhatsApp, odpowiedź tego samego dnia
+- Kontakt przez WhatsApp, odpowiedź do 2 godzin w godzinach pracy
 - Przejęcie ksiąg od poprzedniego biura gratis
 - Certyfikaty SKWP: Magdalena Wojtas i Maciej Wojtas
 - Ubezpieczenie OC biura rachunkowego
@@ -45,7 +45,7 @@ Biuro obsługuje jednoosobowe działalności gospodarcze (KPiR i ryczałt). Ceny
 
 ## FAQ
 
-**Ile kosztuje obsługa JDG?** Pakiety kosztują 199 zł, 349 zł albo 549 zł miesięcznie netto. Który pakiet i jaka kwota dotyczą konkretnej firmy (VAT, liczba dokumentów, pracownicy, środki trwałe), pokazuje wycena online: https://www.wojtaspodatki.pl/wycena — KSeF jest w cenie każdego pakietu.
+**Ile kosztuje obsługa JDG?** Pakiety kosztują 199 zł, 349 zł albo 549 zł miesięcznie netto — od 199 zł także dla VAT-owca (VAT + JPK_V7 w każdym pakiecie). Pakiet zależy od liczby dokumentów i środków trwałych; pakiet i kwotę dla konkretnej firmy pokazuje wycena online: https://www.wojtaspodatki.pl/wycena — KSeF jest w cenie każdego pakietu.
 
 **Czy obsługujecie KSeF?** Tak. Konfiguracja i obsługa KSeF są wliczone w każdy pakiet, bez dopłat.
 
