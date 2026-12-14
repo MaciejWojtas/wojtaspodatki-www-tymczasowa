@@ -6,7 +6,7 @@
     <atom:link href="https://www.wojtaspodatki.pl/blog/rss.xml" rel="self" type="application/rss+xml" />
     <description>Praktyczne artykuły o księgowości, podatkach i KSeF. Biuro rachunkowe Oświęcim.</description>
     <language>pl-PL</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:53:03 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 01:54:10 GMT</lastBuildDate>
     <item>
       <title>Faktura dla osoby fizycznej a KSeF — kiedy poza systemem, jak ją przekazać</title>
       <link>https://www.wojtaspodatki.pl/blog/ksef-faktura-dla-osoby-fizycznej/</link>
@@ -15,6 +15,15 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
       <author>biuro@wojtaspodatki.pl (Magdalena Wojtas)</author>
       <category>Poradnik</category>
+    </item>
+    <item>
+      <title>KSeF nie działa — co zrobić? Tryb offline24, niedostępność i awaria</title>
+      <link>https://www.wojtaspodatki.pl/blog/ksef-nie-dziala-co-robic/</link>
+      <guid isPermaLink="true">https://www.wojtaspodatki.pl/blog/ksef-nie-dziala-co-robic/</guid>
+      <description>Gdy KSeF nie działa, ustawa o VAT pozwala wystawiać faktury poza systemem i przesłać je później. Kiedy stosujesz tryb offline24, kiedy niedostępność ogłoszoną przez MF, a kiedy tryb awaryjny lub awarię całkowitą — terminy przesłania faktur (art. 106nda–106nha ustawy o VAT), kody QR i korekty.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <author>biuro@wojtaspodatki.pl (Magdalena Wojtas)</author>
+      <category>KSeF</category>
     </item>
     <item>
       <title>Remanent (spis z natury) w JDG na KPiR — kiedy, co spisać i jak wycenić</title>
