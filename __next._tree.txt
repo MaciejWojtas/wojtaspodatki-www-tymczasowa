@@ -4,4 +4,4 @@
 :HL["/images/magdalena-profile.jpg","image"]
 :HL["/images/maciej-profile.jpg","image"]
 :HL["/logo.svg","image"]
-0:{"buildId":"RUh5ElMua-30odCM6G6C_","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+0:{"buildId":"1BkvbYfoIMmNJQXdEM0oA","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
