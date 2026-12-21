@@ -6,7 +6,16 @@
     <atom:link href="https://www.wojtaspodatki.pl/blog/rss.xml" rel="self" type="application/rss+xml" />
     <description>Praktyczne artykuły o księgowości, podatkach i KSeF. Biuro rachunkowe Oświęcim.</description>
     <language>pl-PL</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:10:56 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:56:35 GMT</lastBuildDate>
+    <item>
+      <title>Drugi próg podatkowy 2027 w JDG — 120 000 zł od dochodu po odliczeniach, nie od przychodu (stan na 21.12.2026)</title>
+      <link>https://www.wojtaspodatki.pl/blog/drugi-prog-podatkowy-2027-jdg/</link>
+      <guid isPermaLink="true">https://www.wojtaspodatki.pl/blog/drugi-prog-podatkowy-2027-jdg/</guid>
+      <description>Drugi próg podatkowy według przepisów obowiązujących 21 grudnia 2026 r.: 32% od nadwyżki ponad 120 000 zł podstawy obliczenia podatku. Co się wlicza w JDG, jak rosną zaliczki i co z ustawą o progu 130 000 zł.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <author>biuro@wojtaspodatki.pl (Magdalena Wojtas)</author>
+      <category>JDG</category>
+    </item>
     <item>
       <title>Faktura dla osoby fizycznej a KSeF — kiedy poza systemem, jak ją przekazać</title>
       <link>https://www.wojtaspodatki.pl/blog/ksef-faktura-dla-osoby-fizycznej/</link>
