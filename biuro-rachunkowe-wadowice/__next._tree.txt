@@ -4,4 +4,4 @@
 :HL["/images/magdalena-profile.jpg","image"]
 :HL["/images/maciej-profile.jpg","image"]
 :HL["/logo.svg","image"]
-0:{"buildId":"zmFd5kIB1DZ9U-gK97qWH","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"biuro-rachunkowe-wadowice","paramType":null,"paramKey":"biuro-rachunkowe-wadowice","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+0:{"buildId":"XT26Fpm4JIUHS52ComjDa","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"biuro-rachunkowe-wadowice","paramType":null,"paramKey":"biuro-rachunkowe-wadowice","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
