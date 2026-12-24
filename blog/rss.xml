@@ -6,7 +6,16 @@
     <atom:link href="https://www.wojtaspodatki.pl/blog/rss.xml" rel="self" type="application/rss+xml" />
     <description>Praktyczne artykuły o księgowości, podatkach i KSeF. Biuro rachunkowe Oświęcim.</description>
     <language>pl-PL</language>
-    <lastBuildDate>Wed, 23 Dec 2026 23:34:19 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:57:35 GMT</lastBuildDate>
+    <item>
+      <title>Mikrorachunek podatkowy w JDG — generator, NIP czy PESEL i co płacisz na ten rachunek</title>
+      <link>https://www.wojtaspodatki.pl/blog/mikrorachunek-podatkowy-jdg/</link>
+      <guid isPermaLink="true">https://www.wojtaspodatki.pl/blog/mikrorachunek-podatkowy-jdg/</guid>
+      <description>Mikrorachunek podatkowy (indywidualny rachunek podatkowy) w jednoosobowej działalności: gdzie sprawdzić numer, dlaczego z NIP, które podatki na niego wpłacasz, co wpisać w przelewie i dlaczego ZUS płacisz gdzie indziej.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <author>biuro@wojtaspodatki.pl (Magdalena Wojtas)</author>
+      <category>JDG</category>
+    </item>
     <item>
       <title>Drugi próg podatkowy 2027 w JDG — 120 000 zł od dochodu po odliczeniach, nie od przychodu (stan na 21.12.2026)</title>
       <link>https://www.wojtaspodatki.pl/blog/drugi-prog-podatkowy-2027-jdg/</link>
