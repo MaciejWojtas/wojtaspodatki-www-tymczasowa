@@ -6,7 +6,7 @@
     <atom:link href="https://www.wojtaspodatki.pl/blog/rss.xml" rel="self" type="application/rss+xml" />
     <description>Praktyczne artykuły o księgowości, podatkach i KSeF. Biuro rachunkowe Oświęcim.</description>
     <language>pl-PL</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:41:35 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:42:04 GMT</lastBuildDate>
     <item>
       <title>Działalność nierejestrowana 2027 — limit kwartalny, podatek, ZUS i KSeF</title>
       <link>https://www.wojtaspodatki.pl/blog/dzialalnosc-nierejestrowana/</link>
@@ -33,6 +33,15 @@
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <author>biuro@wojtaspodatki.pl (Maciej Wojtas)</author>
       <category>KSeF</category>
+    </item>
+    <item>
+      <title>Zaświadczenie o niezaleganiu z ZUS i urzędu skarbowego — jak je dostać</title>
+      <link>https://www.wojtaspodatki.pl/blog/zaswiadczenie-o-niezaleganiu/</link>
+      <guid isPermaLink="true">https://www.wojtaspodatki.pl/blog/zaswiadczenie-o-niezaleganiu/</guid>
+      <description>Zaświadczenie o niezaleganiu w ZUS (wniosek RWN) i w urzędzie skarbowym: gdzie złożyć wniosek, ile kosztuje, ile się czeka i co zrobić przy zaległości.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <author>biuro@wojtaspodatki.pl (Magdalena Wojtas)</author>
+      <category>JDG</category>
     </item>
     <item>
       <title>ZUS w Oświęcimiu (ul. Chopina 13) — godziny, zasięg i co JDG załatwi bez wizyty</title>
