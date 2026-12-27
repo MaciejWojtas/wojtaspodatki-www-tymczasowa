@@ -16,7 +16,7 @@
 
 ## Zespół
 
-- **Magdalena Wojtas** — księgowa, prowadzi księgi klientów. Certyfikat zawodowy SKWP. Ponad 10 lat doświadczenia.
+- **Magdalena Wojtas** — księgowa, prowadzi księgi klientów. Certyfikat zawodowy SKWP. 10 lat doświadczenia.
 - **Maciej Wojtas** — współwłaściciel, technologia i KSeF. Certyfikat SKWP. 8 lat prowadzenia własnej działalności, w tym spółki z o.o.
 
 ## Usługi i ceny
@@ -55,6 +55,6 @@ Biuro obsługuje jednoosobowe działalności gospodarcze (KPiR i ryczałt). Ceny
 
 **Czy pomagacie założyć działalność?** Tak — pomagamy przy rejestracji w CEIDG, ZUS i VAT oraz wyjaśniamy różnice między formami opodatkowania. Decyzja należy do klienta. Koszt: 150 zł jednorazowo.
 
-**Jak wygląda przejście z innego biura?** Podajesz NIP i kontakt do poprzedniego biura. Korespondencją, przejęciem dokumentów i konfiguracją systemu zajmuje się biuro. Przejęcie ksiąg jest gratis.
+**Jak wygląda przejście z innego biura?** Podajesz NIP i kontakt do poprzedniego biura. Korespondencją, przejęciem dokumentów i konfiguracją systemu zajmuje się biuro. Po stronie klienta zostaje wypowiedzenie umowy, odwołanie pełnomocnictw poprzedniego biura i jego uprawnień w KSeF, zgłoszenie zmiany biura w CEIDG (7 dni od zmiany) i nadanie dostępu: UPL-1, PEL, uprawnienia w KSeF. Przejęcie ksiąg jest gratis.
 
 **Czy obsługujecie spółki z o.o.?** Nie — biuro specjalizuje się w JDG (KPiR i ryczałt).
