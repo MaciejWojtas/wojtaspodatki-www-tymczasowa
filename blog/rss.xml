@@ -6,7 +6,16 @@
     <atom:link href="https://www.wojtaspodatki.pl/blog/rss.xml" rel="self" type="application/rss+xml" />
     <description>Praktyczne artykuły o księgowości, podatkach i KSeF. Biuro rachunkowe Oświęcim.</description>
     <language>pl-PL</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:49:40 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:48:46 GMT</lastBuildDate>
+    <item>
+      <title>e-Doręczenia dla firm: co musi zrobić JDG</title>
+      <link>https://www.wojtaspodatki.pl/blog/e-doreczenia-dla-firm/</link>
+      <guid isPermaLink="true">https://www.wojtaspodatki.pl/blog/e-doreczenia-dla-firm/</guid>
+      <description>Adres do e-Doręczeń musi mieć każda JDG wpisana do CEIDG. Jak go założyć i aktywować, kiedy pismo uznaje się za doręczone i kto może zaglądać do skrzynki.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <author>biuro@wojtaspodatki.pl (Maciej Wojtas)</author>
+      <category>JDG</category>
+    </item>
     <item>
       <title>Kody PKD 2025: jak sprawdzić i zmienić kod w CEIDG</title>
       <link>https://www.wojtaspodatki.pl/blog/kody-pkd-2025/</link>
