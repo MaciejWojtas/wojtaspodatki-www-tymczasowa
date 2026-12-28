@@ -6,7 +6,7 @@
     <atom:link href="https://www.wojtaspodatki.pl/blog/rss.xml" rel="self" type="application/rss+xml" />
     <description>Praktyczne artykuły o księgowości, podatkach i KSeF. Biuro rachunkowe Oświęcim.</description>
     <language>pl-PL</language>
-    <lastBuildDate>Mon, 28 Dec 2026 04:48:36 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:49:40 GMT</lastBuildDate>
     <item>
       <title>Kody PKD 2025: jak sprawdzić i zmienić kod w CEIDG</title>
       <link>https://www.wojtaspodatki.pl/blog/kody-pkd-2025/</link>
@@ -30,6 +30,15 @@
       <link>https://www.wojtaspodatki.pl/blog/vat-ue-jdg/</link>
       <guid isPermaLink="true">https://www.wojtaspodatki.pl/blog/vat-ue-jdg/</guid>
       <description>Kupujesz reklamy albo programy od zagranicznych firm i korzystasz ze zwolnienia z VAT? Kiedy zarejestrować się do VAT UE, jak złożyć VAT-9M i ile zapłacisz.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <author>biuro@wojtaspodatki.pl (Magdalena Wojtas)</author>
+      <category>JDG</category>
+    </item>
+    <item>
+      <title>Jak zamknąć działalność gospodarczą? JDG krok po kroku</title>
+      <link>https://www.wojtaspodatki.pl/blog/zamkniecie-dzialalnosci-gospodarczej/</link>
+      <guid isPermaLink="true">https://www.wojtaspodatki.pl/blog/zamkniecie-dzialalnosci-gospodarczej/</guid>
+      <description>Zamknięcie JDG w CEIDG jest bezpłatne. Kiedy złożyć wniosek, co z ZUS, remanentem i VAT-Z, jak rozliczyć sprzedaż sprzętu i ile trzymać dokumenty.</description>
       <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
       <author>biuro@wojtaspodatki.pl (Magdalena Wojtas)</author>
       <category>JDG</category>
