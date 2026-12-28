@@ -6,12 +6,21 @@
     <atom:link href="https://www.wojtaspodatki.pl/blog/rss.xml" rel="self" type="application/rss+xml" />
     <description>Praktyczne artykuły o księgowości, podatkach i KSeF. Biuro rachunkowe Oświęcim.</description>
     <language>pl-PL</language>
-    <lastBuildDate>Mon, 28 Dec 2026 02:41:02 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 03:42:47 GMT</lastBuildDate>
     <item>
       <title>Kody PKD 2025: jak sprawdzić i zmienić kod w CEIDG</title>
       <link>https://www.wojtaspodatki.pl/blog/kody-pkd-2025/</link>
       <guid isPermaLink="true">https://www.wojtaspodatki.pl/blog/kody-pkd-2025/</guid>
       <description>Stare kody PKD 2007 w CEIDG zmienisz samodzielnie do 31 grudnia 2026 r. Jak sprawdzić swój wpis, dobrać kod PKD 2025 i co zrobi system, jeśli nic nie zrobisz.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <author>biuro@wojtaspodatki.pl (Magdalena Wojtas)</author>
+      <category>JDG</category>
+    </item>
+    <item>
+      <title>VAT UE i VAT-9M: zagraniczne usługi w JDG bez VAT</title>
+      <link>https://www.wojtaspodatki.pl/blog/vat-ue-jdg/</link>
+      <guid isPermaLink="true">https://www.wojtaspodatki.pl/blog/vat-ue-jdg/</guid>
+      <description>Kupujesz reklamy albo programy od zagranicznych firm i korzystasz ze zwolnienia z VAT? Kiedy zarejestrować się do VAT UE, jak złożyć VAT-9M i ile zapłacisz.</description>
       <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
       <author>biuro@wojtaspodatki.pl (Magdalena Wojtas)</author>
       <category>JDG</category>
