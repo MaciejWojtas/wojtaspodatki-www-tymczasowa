@@ -6,12 +6,21 @@
     <atom:link href="https://www.wojtaspodatki.pl/blog/rss.xml" rel="self" type="application/rss+xml" />
     <description>Praktyczne artykuły o księgowości, podatkach i KSeF. Biuro rachunkowe Oświęcim.</description>
     <language>pl-PL</language>
-    <lastBuildDate>Mon, 28 Dec 2026 03:42:47 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:48:36 GMT</lastBuildDate>
     <item>
       <title>Kody PKD 2025: jak sprawdzić i zmienić kod w CEIDG</title>
       <link>https://www.wojtaspodatki.pl/blog/kody-pkd-2025/</link>
       <guid isPermaLink="true">https://www.wojtaspodatki.pl/blog/kody-pkd-2025/</guid>
       <description>Stare kody PKD 2007 w CEIDG zmienisz samodzielnie do 31 grudnia 2026 r. Jak sprawdzić swój wpis, dobrać kod PKD 2025 i co zrobi system, jeśli nic nie zrobisz.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <author>biuro@wojtaspodatki.pl (Magdalena Wojtas)</author>
+      <category>JDG</category>
+    </item>
+    <item>
+      <title>Umowa B2B: co to jest i co sprawdzić przed podpisaniem</title>
+      <link>https://www.wojtaspodatki.pl/blog/umowa-b2b/</link>
+      <guid isPermaLink="true">https://www.wojtaspodatki.pl/blog/umowa-b2b/</guid>
+      <description>Przechodzisz na kontrakt B2B? Sprawdź, co wpisać do umowy, kiedy praca dla byłego pracodawcy odbiera ryczałt i ulgi w ZUS oraz kiedy PIP może uznać ją za etat.</description>
       <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
       <author>biuro@wojtaspodatki.pl (Magdalena Wojtas)</author>
       <category>JDG</category>
