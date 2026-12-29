@@ -6,7 +6,16 @@
     <atom:link href="https://www.wojtaspodatki.pl/blog/rss.xml" rel="self" type="application/rss+xml" />
     <description>Praktyczne artykuły o księgowości, podatkach i KSeF. Biuro rachunkowe Oświęcim.</description>
     <language>pl-PL</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:48:46 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:03:54 GMT</lastBuildDate>
+    <item>
+      <title>Leasing samochodu w JDG: koszty, limit 100 000 zł i VAT 50% czy 100%</title>
+      <link>https://www.wojtaspodatki.pl/blog/leasing-samochodu-jdg-koszty-vat/</link>
+      <guid isPermaLink="true">https://www.wojtaspodatki.pl/blog/leasing-samochodu-jdg-koszty-vat/</guid>
+      <description>Ile raty leasingu auta wejdzie w koszty JDG: limit 100/150/225 tys. zł z nieodliczonym VAT, odsetki, paliwo 75%, AC, VAT 50% lub 100%, ryczałt. Przykład.</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <author>biuro@wojtaspodatki.pl (Maciej Wojtas)</author>
+      <category>JDG</category>
+    </item>
     <item>
       <title>e-Doręczenia dla firm: co musi zrobić JDG</title>
       <link>https://www.wojtaspodatki.pl/blog/e-doreczenia-dla-firm/</link>
