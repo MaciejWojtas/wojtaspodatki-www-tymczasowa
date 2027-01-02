@@ -6,7 +6,7 @@
     <atom:link href="https://www.wojtaspodatki.pl/blog/rss.xml" rel="self" type="application/rss+xml" />
     <description>Praktyczne artykuły o księgowości, podatkach i KSeF. Biuro rachunkowe Oświęcim.</description>
     <language>pl-PL</language>
-    <lastBuildDate>Fri, 01 Jan 2027 00:01:08 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:00:44 GMT</lastBuildDate>
     <item>
       <title>Leasing samochodu w JDG: koszty, limit 100 000 zł i VAT 50% czy 100%</title>
       <link>https://www.wojtaspodatki.pl/blog/leasing-samochodu-jdg-koszty-vat/</link>
@@ -344,7 +344,7 @@
       <title>e-mikrofirma czy biuro rachunkowe? Samodzielne księgowanie JDG w darmowej aplikacji MF (2026)</title>
       <link>https://www.wojtaspodatki.pl/blog/e-mikrofirma-czy-biuro-rachunkowe/</link>
       <guid isPermaLink="true">https://www.wojtaspodatki.pl/blog/e-mikrofirma-czy-biuro-rachunkowe/</guid>
-      <description>e-mikrofirma to darmowa aplikacja MF: faktury, KSeF, JPK_V7. Ale PIT, ZUS DRA i składkę zdrowotną liczysz sam. Sprawdź, czy wystarczy Twojej JDG w 2026.</description>
+      <description>e-mikrofirma to darmowa aplikacja MF: faktury, KSeF, JPK_VAT, a od końca 2026 r. także KPiR i ewidencja przychodów. Sprawdź, co zostaje po Twojej stronie.</description>
       <pubDate>Tue, 18 Aug 2026 00:00:00 GMT</pubDate>
       <author>biuro@wojtaspodatki.pl (Maciej Wojtas)</author>
       <category>Poradnik</category>
